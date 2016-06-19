@@ -6,3 +6,7 @@ In real world applications you always try to automate as much work as possible. 
 ## Examples
 I've created a pogram TestDBGenerator, which creates a large number of random tables with random columns.
 The program does not create tables directly but generates an DDL SQL (DDL - Data Definition Language) file.
+
+## Known Problems
+* With some large databases the generated .dot file may cause problems when rendering with dot (e.g. long computation times or even segmentation faults)
+* I've tested mainly with PostgreSQL; with other databases types may not be recognized perfectly
