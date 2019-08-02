@@ -1,7 +1,7 @@
-# Welcome to the dbvisualizer wiki!
+# Create ER-Diagrams from your existing Databases easily
 
 ## Motivation
-In real world applications you always try to automate as much work as possible. This also applies to the generation of documentation. For Java APIs one usually uses Javadoc and for REST APIs there are also some tools around (like [swagger](https://swagger.io/)). For documentation of large database schemas one could use reverse engineering capabilities of some data modeling tools, but mostly had to do some manual work, because the diagrams created by such tools does not have a nice layout in most cases. So I came up with the idea, to let those diagrams be generated using [GraphViz](http://www.graphviz.org) because GraphViz uses some advanced layout algorithms.
+In real world applications you always try to automate as much work as possible. This also applies to the generation of documentation. For Java APIs one usually uses Javadoc and for REST APIs there are also some tools around (like [swagger](https://swagger.io/)). For documentation of large database schemas one could use reverse engineering capabilities of some data modeling tools, but mostly have to do some manual work, because the diagrams created by such tools does not have a nice layout in most cases. So I came up with the idea, to let those diagrams be generated using [GraphViz](http://www.graphviz.org) because GraphViz uses some advanced layout algorithms.
 
 ## Examples
 I've created a program TestDBGenerator, which creates a large number of random tables with random columns.
